@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevation Strength | Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-title">Elevation Strength</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="creativity.html" class="active">Events</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-header">
+        <h1>Events & Schedule</h1>
+        <p>Stay up to date with gym events and special promotions.</p>
+    </div>
+
+    <section class="section">
+        <div class="countdown-container">
+            <h2>Summer Sale Countdown</h2>
+            <p>Our massive membership sale starts June 1, 2026!</p>
+            <div id="countdown" class="countdown-clock">
+                <div class="time-block"><span id="cd-days">00</span><label>Days</label></div>
+                <div class="time-block"><span id="cd-hours">00</span><label>Hours</label></div>
+                <div class="time-block"><span id="cd-minutes">00</span><label>Min</label></div>
+                <div class="time-block"><span id="cd-seconds">00</span><label>Sec</label></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="calendar-wrap">
+            <div class="cal-header">
+                <button onclick="changeMonth(-1)">&#8592;</button>
+                <h3 id="calMonthYear"></h3>
+                <button onclick="changeMonth(1)">&#8594;</button>
+            </div>
+            <div class="cal-days-header">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div id="calGrid" class="cal-grid"></div>
+            
+            <div id="eventDetail" class="event-panel" style="display:none;">
+                <h4 id="eventDetailTitle"></h4>
+                <ul id="eventDetailList"></ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Elevation Strength. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

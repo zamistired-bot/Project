@@ -1,0 +1,168 @@
+/* Elevation Strength - Global Styles */
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #1a1a1a;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-title {
+    color: #cc0000;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #cc0000;
+}
+
+/* Page Headers */
+.page-header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.section {
+    padding: 40px 10%;
+}
+
+/* Countdown Clock */
+.countdown-clock {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.time-block {
+    background: #1a1a1a;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 80px;
+}
+
+.time-block span {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #cc0000;
+}
+
+/* Calendar Styling */
+.calendar-wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cal-header {
+    background: #cc0000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    align-items: center;
+}
+
+.cal-header button {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.cal-days-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: #eee;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.cal-day {
+    min-height: 100px;
+    border: 1px solid #ddd;
+    padding: 5px;
+    background: #fff;
+}
+
+.cal-day.has-event {
+    background: #fff0f0;
+    cursor: pointer;
+    border-bottom: 4px solid #cc0000;
+}
+
+.event-panel {
+    padding: 20px;
+    border-top: 2px solid #cc0000;
+    background: #fafafa;
+}
+
+/* Form Styles (For Membership Page) */
+.form-container {
+    background: white;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.form-group { margin-bottom: 15px; }
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#error-box {
+    background: #ffdce0;
+    color: #cc0000;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 5px solid #cc0000;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a1a1a;
+    color: white;
+    margin-top: 40px;
+}
